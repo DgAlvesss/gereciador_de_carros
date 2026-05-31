@@ -1,0 +1,217 @@
+/* Estilos gerais do corpo da página */
+body {
+    background-color: #e8f3fb;
+    font-family: Arial, sans-serif;
+    color: #2b3350;
+}
+
+/* Navbar principal */
+.site-navbar {
+    background-color: #1f2758;
+    border-bottom: 5px solid #17a957;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+}
+
+/* Ícone do menu */
+.logo-menu {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    background-color: white;
+    padding: 3px;
+    border-radius: 3px;
+}
+
+/* Banner superior com título e descrição */
+.banner {
+    position: relative;
+    overflow: hidden;
+    min-height: 170px;
+    padding: 35px 8%;
+    background: linear-gradient(90deg, #ffffff 0%, #ffffff 65%, #dff0fb 100%);
+    border-bottom: 1px solid #d3e1ec;
+}
+
+.banner h1 {
+    color: #105cac;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.banner p {
+    color: #4c5875;
+    margin: 0;
+}
+
+/* Elementos decorativos do banner */
+.losango {
+    position: absolute;
+    width: 95px;
+    height: 95px;
+    transform: rotate(45deg);
+}
+
+.losango.azul {
+    right: 90px;
+    top: 35px;
+    background-color: #105cac;
+}
+
+.losango.verde {
+    right: -35px;
+    top: 85px;
+    background-color: #17a957;
+}
+
+/* Caixa principal branca com sombra */
+.caixa-principal {
+    margin-top: 25px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 5px;
+    border-top: 4px solid #105cac;
+    box-shadow: 0 2px 10px rgba(20, 40, 70, 0.12);
+}
+
+/* Cards de painel de conteúdo */
+.painel-card {
+    border: 1px solid #d9e5ef;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.titulo-card {
+    color: white;
+    border: 0;
+}
+
+.azul-card {
+    background-color: #105cac;
+}
+
+.verde-card {
+    background-color: #17a957;
+}
+
+.card-body {
+    padding: 18px;
+}
+
+/* Estilo do item de carro na lista */
+.carro-item {
+    background-color: #f8fbfe;
+    border: 1px solid #d9e5ef;
+    border-left: 4px solid #105cac;
+    border-radius: 4px;
+    padding: 12px;
+}
+
+.carro-item h5 {
+    color: #105cac;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.carro-item p {
+    margin: 4px 0;
+    color: #4c5875;
+    font-size: 0.9rem;
+}
+
+/* Botões personalizados */
+.btn {
+    border-radius: 3px;
+    font-size: 0.9rem;
+}
+
+.botao-azul,
+.btn-info {
+    background-color: #105cac;
+    border-color: #105cac;
+    color: white;
+}
+
+.botao-azul:hover,
+.btn-info:hover {
+    background-color: #0b4b91;
+    border-color: #0b4b91;
+    color: white;
+}
+
+.botao-verde {
+    background-color: #17a957;
+    border-color: #17a957;
+    color: white;
+}
+
+.botao-verde:hover {
+    background-color: #118a47;
+    border-color: #118a47;
+    color: white;
+}
+
+.btn-danger {
+    background-color: #d64646;
+    border-color: #d64646;
+}
+
+/* Estilos dos campos do formulário */
+.form-control {
+    border-radius: 3px;
+    border: 1px solid #bccddd;
+    font-size: 0.9rem;
+}
+
+.form-control:focus {
+    border-color: #105cac;
+    box-shadow: 0 0 0 0.15rem rgba(16, 92, 172, 0.18);
+}
+
+label {
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #2b3350;
+}
+
+/* Cabeçalho do modal */
+.modal-topo {
+    background-color: #1f2758;
+    color: white;
+}
+
+/* Rodapé do aplicativo */
+.rodape {
+    margin-top: 40px;
+    padding: 18px;
+    text-align: center;
+    background-color: #1f2758;
+    color: white;
+}
+
+.rodape p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Responsividade para telas pequenas */
+@media (max-width: 700px) {
+    .banner {
+        padding: 28px 20px;
+    }
+
+    .losango {
+        display: none;
+    }
+
+    .caixa-principal {
+        padding: 15px;
+    }
+}
